@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://YOUR-DOWNLOAD-LINK"><img src="https://img.shields.io/badge/Downloads-357k%2B-brightgreen" alt="357k+ Downloads"></a>
-  <a href="https://github.com/YOUR-USERNAME/YOUR-REPO"><img src="https://img.shields.io/badge/stars-69k%2B-yellow?logo=github&logoColor=white" alt="69k+ stars"></a>
+  <a href="https://github.com/YOUR-USERNAME/YOUR-REPO"><img src="https://img.shields.io/badge/stars-68k%2B-yellow?logo=github&logoColor=white" alt="68k+ stars"></a>
   <a href="https://github.com/YOUR-USERNAME/YOUR-REPO/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
   <a href="https://YOUR-DOCS-LINK"><img src="https://img.shields.io/badge/Documentation-read-informational" alt="Documentation"></a>
   <a href="https://www.virustotal.com/gui/file/f983ab4be3ea41198cb2177b2313d20e2e0f9aa067835758f6d52885a0e66c42/detection"><img src="https://img.shields.io/badge/VirusTotal-0%2F62-brightgreen?logo=virustotal&logoColor=white" alt="VirusTotal 0/62 detections"></a>
