@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://YOUR-DOWNLOAD-LINK"><img src="https://img.shields.io/badge/Downloads-369k%2B-brightgreen" alt="369k+ Downloads"></a>
+  <a href="https://YOUR-DOWNLOAD-LINK"><img src="https://img.shields.io/badge/Downloads-371k%2B-brightgreen" alt="371k+ Downloads"></a>
   <a href="https://github.com/YOUR-USERNAME/YOUR-REPO"><img src="https://img.shields.io/badge/stars-70k%2B-yellow?logo=github&logoColor=white" alt="70k+ stars"></a>
   <a href="https://github.com/YOUR-USERNAME/YOUR-REPO/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
   <a href="https://YOUR-DOCS-LINK"><img src="https://img.shields.io/badge/Documentation-read-informational" alt="Documentation"></a>
